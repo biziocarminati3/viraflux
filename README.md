@@ -7,6 +7,17 @@ Você conta a ideia. O ViraFlux coloca o seu Claude para trabalhar: roteiro, voz
 
 ---
 
+## ✨ Novidades da versão 0.2.0
+
+- **✂️ Editar vídeo:** mande um vídeo seu e diga o que quer. O Claude assiste, monta um plano de edição, pergunta se você quer imagens, legenda ou música, e só edita depois que você aprovar.
+- **🧍 Personagens e cenários:** converse com o Claude, veja o desenho na hora e guarde o seu personagem para usar em todas as histórias.
+- **📎 Seguir referência:** mande uma foto ou um vídeo do seu personagem principal. O vídeo é analisado a 30 quadros por segundo para copiar também os movimentos.
+- **🎨 Meu estilo:** nas boas-vindas, você conta o seu estilo e o ViraFlux personaliza o Claude para todos os vídeos.
+- **🎙️ Vozes:** escolha a voz da narração e ouça antes. Dá para usar as suas vozes do ElevenLabs com a sua própria chave.
+- **⚡ Acelerar:** faz o render ir mais rápido em PCs mais fortes.
+
+---
+
 ## ⬇ Baixar
 
 Vá em **[Releases](../../releases/latest)** e baixe o arquivo **`ViraFlux-Instalador-x.x.x.exe`**.
@@ -59,8 +70,10 @@ Na primeira vez que você abrir o instalador, o Windows pode mostrar uma **tela 
 1. Abra o **ViraFlux**.
 2. Crie a sua conta dentro do app. Ela fica **só no seu computador**.
 3. Siga a tela **"Conectar o Claude"**: o app mostra um comando para colar uma vez no terminal. Depois disso, o seu Claude enxerga o ViraFlux.
-4. Vá em **Novo vídeo**, escolha o modo (**Automático**, **Semiautomático** ou **Manual**), escreva a sua ideia e envie.
-5. Acompanhe em **Meus pedidos**: a barra de progresso mostra cada etapa e o vídeo aparece pronto para assistir e baixar.
+4. Responda às **boas-vindas**: o app mostra as suas skills (ou cria a primeira) e pergunta o seu estilo, os seus personagens e o tipo de vídeo. Dá para pular e mudar depois em **Meu estilo**.
+5. Quer editar um vídeo que você já tem? Vá em **Editar vídeo**, mande o arquivo e diga o que quer.
+6. Para criar do zero, vá em **Novo vídeo**, escolha o modo (**Automático**, **Semiautomático** ou **Manual**), escreva a sua ideia e envie.
+7. Acompanhe em **Meus pedidos**: a barra de progresso mostra cada etapa e o vídeo aparece pronto para assistir e baixar.
 
 ---
 
@@ -77,6 +90,14 @@ Na primeira vez que você abrir o instalador, o Windows pode mostrar uma **tela 
 
 Abra **Configurações do Windows → Aplicativos → Aplicativos instalados**, procure **ViraFlux** e clique em **Desinstalar**.
 Para apagar também os seus pedidos e vídeos, apague a pasta `%APPDATA%\ViraFlux`. Cole esse endereço na barra do Explorador de Arquivos.
+
+---
+
+## ⚠️ Avisos
+
+- O ViraFlux é um projeto independente. Ele **não é ligado** à Anthropic, à Microsoft, ao ElevenLabs nem à Roblox.
+- A conexão com o **ElevenLabs** é opcional, usa a sua própria conta e é só para maiores de 18 anos. Siga as regras do seu plano, principalmente se for ganhar dinheiro com os vídeos.
+- Cada pessoa é responsável pelos vídeos que cria. Use só vozes, músicas e imagens que você tenha permissão para usar.
 
 ---
 
